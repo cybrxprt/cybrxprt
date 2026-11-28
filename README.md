@@ -6,7 +6,21 @@ We serve organizations across 30+ countries remotely from Toronto, Canada, with 
 
 ---
 
-## Free Zero-Signup Security Tools
+## Open-Source Security Tools & Extensions
+
+Zero-dependency CLIs, GitHub Actions, Chrome MV3, and VS Code extensions maintained at [cybrxprt.com/open-source](https://www.cybrxprt.com/open-source):
+
+| Repository | Delivery | What it does | Link |
+| :--- | :--- | :--- | :--- |
+| **`mcp-audit`** | CLI · GitHub Action (SARIF) · VS Code Extension | Scans `mcp.json`, Cursor, and Claude configs for tool poisoning, hardcoded tokens, unpinned `npx`/`uvx`, and broad scopes | [github.com/cybrxprt/mcp-audit](https://github.com/cybrxprt/mcp-audit) |
+| **`ai-compliance-as-code`** | CLI · GitHub Action (SARIF + Markdown) | Evaluates `ai-system.yaml` against 18 ISO/IEC 42001 Annex A, NIST AI RMF 1.0, and EU AI Act controls | [github.com/cybrxprt/ai-compliance-as-code](https://github.com/cybrxprt/ai-compliance-as-code) |
+| **`cybrxprt-surface`** | CLI · GitHub Action · Chrome MV3 Extension | Passive domain grader checking DMARC, SPF, CAA, MTA-STS, TLS hygiene, HTTP headers, `security.txt`, and Shodan InternetDB | [github.com/cybrxprt/cybrxprt-surface](https://github.com/cybrxprt/cybrxprt-surface) |
+| **`agent-redteam`** | CLI · GitHub Action (HTML + SARIF) | Executes 20 deterministic OWASP LLM Top 10 and MITRE ATLAS probes against OpenAI, Anthropic, Gemini, or Ollama | [github.com/cybrxprt/agent-redteam](https://github.com/cybrxprt/agent-redteam) |
+| **`ai-security-incidents`** | Open Dataset (CC BY 4.0) · CLI · GitHub Action | Curated catalog of 15 LLM, RAG, MCP, and AI infrastructure incidents mapped to OWASP LLM Top 10 and MITRE ATLAS | [github.com/cybrxprt/ai-security-incidents](https://github.com/cybrxprt/ai-security-incidents) |
+
+---
+
+## Free Zero-Signup Web Security Tools
 
 Built by our practitioners with no email gates, sales forms, or active scanning against target servers:
 
@@ -18,7 +32,7 @@ Built by our practitioners with no email gates, sales forms, or active scanning 
 
 ---
 
-## Open Research & Public Repositories
+## Open Research & Public Templates
 
 - **[canada-cold-chain-exposure](https://github.com/cybrxprt/canada-cold-chain-exposure):** Passive Shodan exposure dataset and methodology from the *Canada Cold Chain Exposure Report* (`1,079` exposed refrigeration-controller services across `104` Canadian IPs; `76.5%` end-of-life models). Full interactive report: [cybrxprt.com/cold-chain](https://www.cybrxprt.com/cold-chain) · Machine-readable JSON: [`/data/canada-cold-chain.json`](https://www.cybrxprt.com/data/canada-cold-chain.json).
 - **[ai-security-checklists](https://github.com/cybrxprt/ai-security-checklists):** Ungated practitioner templates and crosswalks for AI Acceptable Use Policy, 32-control AI Security Readiness Checklist, MCP Server Hardening Guide, Incident Response Playbook, NIST AI RMF Crosswalk, and Enterprise Security Questionnaire Library.
@@ -33,6 +47,7 @@ Built by our practitioners with no email gates, sales forms, or active scanning 
 ## Contact & Verification
 
 - **Website:** https://www.cybrxprt.com
+- **Open Source Hub:** https://www.cybrxprt.com/open-source
 - **Free 90-Minute Cybersecurity Audit:** https://www.cybrxprt.com/audit
 - **Trust Center:** https://www.cybrxprt.com/trust
 - **LinkedIn:** https://www.linkedin.com/company/cybrxprt
